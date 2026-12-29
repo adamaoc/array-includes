@@ -1,3 +1,5 @@
+> Built in 2015. No longer maintained.
+
 # array-includes
 
 [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/includes](MDN array.prototype.includes)
